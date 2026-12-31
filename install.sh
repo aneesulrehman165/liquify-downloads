@@ -98,3 +98,20 @@ fi
 say ""
 say "Installation finished. Some GNOME Shell extension changes may require logging out and back in."
 say "Remove Liquify at any time with: sudo apt remove liquify"
+say ""
+printf '\033[1;36m'
+printf '%s\n' '  ██╗     ██╗ ██████╗ ██╗   ██╗██╗███████╗██╗   ██╗'
+printf '%s\n' '  ██║     ██║██╔═══██╗██║   ██║██║██╔════╝╚██╗ ██╔╝'
+printf '%s\n' '  ██║     ██║██║   ██║██║   ██║██║█████╗   ╚████╔╝ '
+printf '%s\n' '  ██║     ██║██║▄▄ ██║╚██╗ ██╔╝██║██╔══╝    ╚██╔╝  '
+printf '%s\n' '  ███████╗██║╚██████╔╝ ╚████╔╝ ██║██║        ██║   '
+printf '%s\n' '  ╚══════╝╚═╝ ╚══▀▀═╝   ╚═══╝  ╚═╝╚═╝        ╚═╝   '
+printf '\033[0m'
+printf '\033[1;33m========================================================================\033[0m\n'
+printf '\033[1;92;1m'
+printf '%s\n' '                    YOUR DESKTOP. REIMAGINED.'
+printf '\033[0m'
+printf '\033[1;33m------------------------------------------------------------------------\033[0m\n'
+printf '\033[1;96;1m                    aneesulrehman165@gmail.com\033[0m\n'
+printf '\033[1;33m========================================================================\033[0m\n'
+printf '\n'
