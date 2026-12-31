@@ -12,6 +12,12 @@ curl -fsSL https://raw.githubusercontent.com/aneesulrehman165/liquify-downloads/
 
 The installer fetches the latest stable release, downloads the architecture-independent Debian package, verifies its SHA-256 checksum, and installs it through APT. It then applies Liquify to the current GNOME user.
 
+The custom v.gd alias must point to this installer script. Until that alias is created, use the direct URL:
+
+~~~bash
+curl -fsSL https://raw.githubusercontent.com/aneesulrehman165/liquify-downloads/main/install.sh | sh
+~~~
+
 GNOME Shell 46 or newer is required. The package targets GNOME desktops on Kali Linux, Debian and Ubuntu. It does not install GNOME or replace your desktop environment.
 
 ## What it installs
