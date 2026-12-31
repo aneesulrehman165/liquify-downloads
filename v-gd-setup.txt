@@ -1,0 +1,1 @@
+See the main README for the public one-command installer. The installer URL is https://v.gd/liquify and must redirect to https://raw.githubusercontent.com/aneesulrehman165/liquify-downloads/main/install.sh.
